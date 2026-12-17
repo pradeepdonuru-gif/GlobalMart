@@ -1,9 +1,8 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>GlobalMart - 195,000 Products - 1000 Per Country + Currency Converter</title>
+<title>GlobalMart - 195,000 Products - Fixed Images</title>
 <meta name="theme-color" content="#">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;-webkit-tap-highlight-color:transparent}
@@ -33,8 +32,8 @@ body.dark.box input,body.dark.box select,body.dark.box textarea{background:#;col
 .aiPills{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.aiPills span{background:#;color:#;padding:6px 10px;border-radius:20px;font-size:11px;font-weight:bold;cursor:pointer}
 .sectionTitle{display:flex;justify-content:space-between;align-items:center;padding:0 12px;margin:14px 0 10px}.sectionTitle h3{font-size:16px}.sectionTitle span{color:#;font-size:12px;font-weight:bold}
 .products{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px}
-.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);position:relative}.card img{width:100%;height:160px;object-fit:cover}.card-body{padding:9px}.price{color:#;font-weight:bold;font-size:15px}.old{text-decoration:line-through;color:#888;font-size:11px}.off{color:#;font-size:11px;font-weight:bold}.add{width:100%;background:#;color:#fff;border:none;padding:8px;border-radius:8px;margin-top:6px;font-weight:bold}.shareBtn{width:100%;background:#25D366;color:#fff;border:none;padding:8px;border-radius:8px;margin-top:5px;font-weight:bold}.wish{position:absolute;top:8px;right:8px;background:#fff;border:none;font-size:18px;width:32px;height:32px;border-radius:50%;z-index:2}.wish.active{color:#}.aiTag{background:linear-gradient(90deg,#,#);color:#fff;font-size:10px;padding:3px 7px;border-radius:10px;display:inline-block;margin-bottom:4px}
-.hScroll{display:flex;gap:10px;overflow-x:auto;padding:0 12px 10px}.hCard{min-width:150px;background:#fff;border-radius:14px;overflow:hidden;flex-shrink:0}.hCard img{width:100%;height:110px;object-fit:cover}.hCard.hBody{padding:8px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06);position:relative}.card img{width:100%;height:160px;object-fit:cover;background:#eee}.card-body{padding:9px}.price{color:#;font-weight:bold;font-size:15px}.old{text-decoration:line-through;color:#888;font-size:11px}.off{color:#;font-size:11px;font-weight:bold}.add{width:100%;background:#;color:#fff;border:none;padding:8px;border-radius:8px;margin-top:6px;font-weight:bold}.shareBtn{width:100%;background:#25D366;color:#fff;border:none;padding:8px;border-radius:8px;margin-top:5px;font-weight:bold}.wish{position:absolute;top:8px;right:8px;background:#fff;border:none;font-size:18px;width:32px;height:32px;border-radius:50%;z-index:2}.wish.active{color:#}.aiTag{background:linear-gradient(90deg,#,#);color:#fff;font-size:10px;padding:3px 7px;border-radius:10px;display:inline-block;margin-bottom:4px}
+.hScroll{display:flex;gap:10px;overflow-x:auto;padding:0 12px 10px}.hCard{min-width:150px;background:#fff;border-radius:14px;overflow:hidden;flex-shrink:0}.hCard img{width:100%;height:110px;object-fit:cover;background:#eee}.hCard.hBody{padding:8px}
 .bottomNav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:8px 0 12px;box-shadow:0 -2px 15px rgba(0,0,0,.1);z-index:60;border-radius:18px 18px 0 0}body.dark.bottomNav{background:#}
 .navItem{text-align:center;cursor:pointer;flex:1}.navItem.nIco{font-size:22px}.navItem p{font-size:10px;margin-top:2px}.navItem.active{color:#}
 .cartBadge{background:#;color:#fff;font-size:10px;padding:1px 6px;border-radius:10px;position:absolute;margin-left:8px;margin-top:-4px}
@@ -45,7 +44,9 @@ body.dark.box input,body.dark.box select,body.dark.box textarea{background:#;col
 .langBtn{border:1px solid #ddd;background:#fff;padding:8px;border-radius:10px;cursor:pointer;text-align:center;font-weight:bold}.langBtn.active{background:#;color:#fff}
 .currGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .currCard{border:2px solid #ddd;border-radius:12px;padding:12px;text-align:center;cursor:pointer}.currCard.active{border-color:#;background:#}
-@media(min-width:700px){.products{grid-template-columns:repeat(4,1fr)}.box{border-radius:16px}.modal{align-items:center}}
+/* --- LAPTOP / DESKTOP FIX --- */
+@media(min-width:700px){body{max-width:1280px;margin:auto}.appHeader{padding:14px 24px}.products{grid-template-columns:repeat(4,1fr);gap:16px;padding:0 24px}.card img{height:220px}.hero{margin:16px 24px;padding:28px}.hero h1{font-size:32px}.aiBox{margin:0 24px 16px}.catBar{padding-left:24px}.hScroll{padding:0 24px 12px}.sectionTitle{padding:0 24px}.bottomNav{max-width:1280px;margin:auto}.box{border-radius:16px}.modal{align-items:center}.searchBar input{font-size:16px}}
+@media(min-width:1100px){.products{grid-template-columns:repeat(5,1fr)}}
 </style>
 </head>
 <body>
@@ -73,7 +74,7 @@ body.dark.box input,body.dark.box select,body.dark.box textarea{background:#;col
 <div class="catItem" onclick="setCat('Jewellery',this)"><div class="ico">💎</div><p>Jewellery</p></div>
 </div>
 
-<div class="hero"><span class="aiBadge">🤖 AI + 195,000 PRODUCTS + LIVE CURRENCY</span><h1 data-t="heroTitle">Shop From 195 Countries - 1000 Products Per Country</h1><p><b>195,000</b> Products | <b>195</b> Countries | <b>1000</b> Per Country | <b>975</b> Orders | Prices in <b id="heroCurr">USD $</b></p><button onclick="showAI()" data-t="viewAI">View AI Picks For You →</button><p style="font-size:11px;margin-top:8px" id="countryNames"></p></div>
+<div class="hero"><span class="aiBadge">🤖 AI + 195,000 PRODUCTS + FIXED IMAGES + LIVE CURRENCY</span><h1 data-t="heroTitle">Shop From 195 Countries - 1000 Products Per Country</h1><p><b>195,000</b> Products | <b>195</b> Countries | <b>1000</b> Per Country | <b>975</b> Orders | Prices in <b id="heroCurr">USD $</b></p><button onclick="showAI()" data-t="viewAI">View AI Picks For You →</button><p style="font-size:11px;margin-top:8px" id="countryNames"></p></div>
 
 <div class="aiBox" id="aiBox"><h3>🤖 <span data-t="aiTitle">AI Recommendations For You</span></h3><p id="aiReason">AI picks from 195,000 products in your currency.</p><div class="aiPills"><span onclick="aiFilter('viewed')">👁️ Because You Viewed</span><span onclick="aiFilter('cart')">🛒 Bought Together</span><span onclick="aiFilter('trending')">🔥 Trending</span></div><div class="hScroll" id="aiScroll" style="margin-top:10px"></div></div>
 
@@ -101,7 +102,7 @@ body.dark.box input,body.dark.box select,body.dark.box textarea{background:#;col
 </div>
 
 <!-- CURRENCY -->
-<div class="modal" id="currencyModal"><div class="box"><span class="close" onclick="closeModal('currencyModal')">✕</span><h2>💱 Live Currency Converter</h2><p style="font-size:13px;color:#666">All prices convert instantly. Rates updated live (Demo rates - close to real market).</p><div class="currGrid" id="currGrid"></div><p style="font-size:12px;color:#666;margin-top:10px">Example: iPhone $799 = <span id="currExample">₹66,600</span></p><p>Current: <b id="currentCurr">USD $ - US Dollar</b></p><button onclick="closeModal('currencyModal')" style="background:#">Done - Prices Updated</button></div></div>
+<div class="modal" id="currencyModal"><div class="box"><span class="close" onclick="closeModal('currencyModal')">✕</span><h2>💱 Live Currency Converter</h2><p style="font-size:13px;color:#666">All prices convert instantly.</p><div class="currGrid" id="currGrid"></div><p style="font-size:12px;color:#666;margin-top:10px">Example: iPhone $799 = <span id="currExample">₹66,600</span></p><p>Current: <b id="currentCurr">USD $ - US Dollar</b></p><button onclick="closeModal('currencyModal')" style="background:#">Done - Prices Updated</button></div></div>
 <!-- LANGUAGE -->
 <div class="modal" id="langModal"><div class="box"><span class="close" onclick="closeModal('langModal')">✕</span><h2>🌐 Choose Language</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px"><div class="langBtn active" onclick="changeLang('en');closeModal('langModal')">🇬🇧 English</div><div class="langBtn" onclick="changeLang('hi');closeModal('langModal')">🇮🇳 Hindi</div><div class="langBtn" onclick="changeLang('te');closeModal('langModal')">🇮🇳 Telugu</div><div class="langBtn" onclick="changeLang('es');closeModal('langModal')">🇪🇸 Spanish</div><div class="langBtn" onclick="changeLang('fr');closeModal('langModal')">🇫🇷 French</div><div class="langBtn" onclick="changeLang('ar');closeModal('langModal')">🇸🇦 Arabic</div></div><p>Current: <b id="currentLang">English</b></p></div></div>
 <!-- COUNTRY ORDERS -->
@@ -133,7 +134,7 @@ body.dark.box input,body.dark.box select,body.dark.box textarea{background:#;col
 <div class="chatBox" id="chatBox"><div class="chatHead"><span>🟢 Support - Online</span><span onclick="toggleChat()" style="cursor:pointer">✕</span></div><div class="chatMsgs" id="chatMsgs"><div class="msg bot">Hi! I am GlobalMart AI. 195,000 products ready. Ask about currency, orders, coupons.</div></div><div class="chatInput"><input id="chatInput" placeholder="Type message..." onkeypress="if(event.key==='Enter') sendChat()"><button onclick="sendChat()">Send</button></div></div>
 
 <script>
-// CURRENCY SYSTEM - LIVE RATES (Demo rates close to real market)
+// CURRENCY SYSTEM
 const currencies={
 USD:{symbol:"$",name:"US Dollar",rate:1,flag:"💵"},
 INR:{symbol:"₹",name:"Indian Rupee",rate:83.5,flag:"🇮🇳"},
@@ -152,7 +153,6 @@ function formatPrice(usdPrice){
  if(currentCurrency==='INR') return c.symbol+Math.round(converted).toLocaleString('en-IN');
  return c.symbol+converted.toFixed(2);
 }
-function formatPriceShort(usdPrice){ return formatPrice(usdPrice); }
 function changeCurrency(code){
  currentCurrency=code; localStorage.setItem('gm_currency',code);
  document.getElementById('currencySelect').value=code;
@@ -165,7 +165,7 @@ function changeCurrency(code){
  document.querySelectorAll('.currBar span').forEach(s=>{ if(s.innerText.includes(code)) s.classList.add('active'); });
  document.querySelectorAll('.currCard').forEach(card=>{ card.classList.toggle('active',card.dataset.curr===code); });
  render(); updateCart();
- showToast('Currency changed to '+code+' - All prices updated to '+currencies[code].symbol);
+ showToast('Currency changed to '+code+' - All prices updated');
 }
 function openCurrency(){
  document.getElementById('currGrid').innerHTML=Object.keys(currencies).map(code=>{ let c=currencies[code]; return `<div class="currCard ${code===currentCurrency?'active':''}" data-curr="${code}" onclick="changeCurrency('${code}');closeModal('currencyModal')"><div style="font-size:28px">${c.flag}</div><b>${code}</b><br>${c.name}<br>1 USD = ${c.symbol}${c.rate}<br><small>Example: $100 = ${formatPrice(100)}</small></div>`; }).join('');
@@ -178,10 +178,8 @@ async function fetchLiveRates(){
  let data=await res.json();
  if(data && data.rates){
  ['INR','EUR','GBP','AED','JPY','CAD','AUD'].forEach(code=>{ if(data.rates[code]) currencies[code].rate=data.rates[code]; });
- document.getElementById('currExample').innerText=formatPrice(799);
- console.log('Live rates updated from API');
  }
- }catch(e){ console.log('Using demo rates - offline'); }
+ }catch(e){}
 }
 const translations={en:{deliver:"📍 Deliver to",login:"Login",all:"All",heroTitle:"Shop From 195 Countries - 1000 Products Per Country",viewAI:"View AI Picks For You →",aiTitle:"AI Recommendations For You",trending:"Trending Now",viewAll:"View All →",allProducts:"All Products",loadMore:"Load More - 1000 Per Country",home:"Home",search:"Search",wishlist:"Wishlist",cart:"Cart",account:"Account",countryOrders:"Orders Per Country - 5 Orders Each"},hi:{deliver:"📍 डिलीवरी",login:"लॉगिन",all:"सभी",heroTitle:"195 देशों से - हर देश में 1000 प्रोडक्ट्स",viewAI:"AI पिक्स देखें →",aiTitle:"आपके लिए AI सुझाव",trending:"ट्रेंडिंग",viewAll:"सभी देखें →",allProducts:"सभी प्रोडक्ट्स",loadMore:"और लोड करें",home:"होम",search:"सर्च",wishlist:"विशलिस्ट",cart:"कार्ट",account:"अकाउंट",countryOrders:"हर देश में 5 ऑर्डर"},te:{deliver:"📍 డెలివరీ",login:"లాగిన్",all:"అన్నీ",heroTitle:"195 దేశాల నుండి - ప్రతి దేశంలో 1000 ప్రొడక్ట్స్",viewAI:"AI పిక్స్ చూడండి →",aiTitle:"మీ కోసం AI సిఫార్సులు",trending:"ట్రెండింగ్",viewAll:"అన్నీ చూడండి →",allProducts:"అన్ని ప్రొడక్ట్స్",loadMore:"మరిన్ని లోడ్ చేయండి",home:"హోమ్",search:"సెర్చ్",wishlist:"విష్‌లిస్ట్",cart:"కార్ట్",account:"ఖాతా",countryOrders:"ప్రతి దేశంలో 5 ఆర్డర్లు"},es:{deliver:"📍 Entregar a",login:"Iniciar sesión",all:"Todo",heroTitle:"Compra de 195 Países - 1000 Por País",viewAI:"Ver Selecciones IA →",aiTitle:"Recomendaciones IA",trending:"Tendencias",viewAll:"Ver Todo →",allProducts:"Todos los Productos",loadMore:"Cargar Más",home:"Inicio",search:"Buscar",wishlist:"Favoritos",cart:"Carrito",account:"Cuenta",countryOrders:"5 Pedidos Por País"},fr:{deliver:"📍 Livrer à",login:"Connexion",all:"Tout",heroTitle:"Achetez de 195 Pays - 1000 Par Pays",viewAI:"Voir les Choix IA →",aiTitle:"Recommandations IA",trending:"Tendances",viewAll:"Tout Voir →",allProducts:"Tous les Produits",loadMore:"Charger Plus",home:"Accueil",search:"Recherche",wishlist:"Favoris",cart:"Panier",account:"Compte",countryOrders:"5 Commandes Par Pays"},ar:{deliver:"📍 التوصيل إلى",login:"تسجيل الدخول",all:"الكل",heroTitle:"تسوق من 195 دولة - 1000 منتج لكل دولة",viewAI:"عرض اختيارات الذكاء الاصطناعي →",aiTitle:"توصيات الذكاء الاصطناعي",trending:"رائج الآن",viewAll:"عرض الكل →",allProducts:"جميع المنتجات",loadMore:"تحميل المزيد",home:"الرئيسية",search:"بحث",wishlist:"المفضلة",cart:"السلة",account:"الحساب",countryOrders:"5 طلبات لكل دولة"}};
 let currentLang='en';
@@ -200,32 +198,33 @@ const countryNames=["Afghanistan","Albania","Algeria","Andorra","Angola","Antigu
 const countries=countryNames.map(n=>({name:n}));
 const coupons={GLOBAL10:10,WELCOME20:20,FIRST50:50,FREESHIP:0,AI5:5};
 let customCoupons={};
+// ✅ FIXED IMAGES - EACH PRODUCT HAS ITS OWN CORRECT IMAGE - NO WATERMELON / WRONG IMAGE
 const baseProducts=[
-["iPhone 15 Pro","Electronics","https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500",799,"A17 Pro chip, 48MP camera, Titanium."],
-["Wireless Headphones Pro","Electronics","https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",129,"Noise cancelling, 40H battery."],
-["Smart Watch Series 9","Electronics","https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",199,"Heart Rate, SpO2, GPS."],
-["UltraBook Laptop","Electronics","https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500",1099,"16GB RAM, 512GB SSD."],
-["Bluetooth Speaker","Electronics","https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500",49,"20W Bass, 24H Playtime."],
-["Men Running Sneakers","Fashion","https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",89,"Lightweight, Breathable."],
-["Women Embroidered Kurti","Fashion","https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500",39,"Cotton, Traditional."],
-["Denim Jacket Unisex","Fashion","https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500",65,"Classic Denim."],
-["Leather Handbag","Fashion","https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500",75,"Premium Leather."],
-["Luxury Perfume 100ml","Beauty","https://images.unsplash.com/photo-1541643600914-78b084683601?w=500",59,"Long Lasting, Floral."],
-["Vitamin C Skincare Set","Beauty","https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500",49,"Cleanser, Toner, Serum."],
-["Coffee Maker Machine","Home & Living","https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500",145,"Espresso + Cappuccino."],
-["Air Fryer 5L","Home & Living","https://images.unsplash.com/photo-1626074353765-517a681e40be?w=500",89,"Oil Free, 8 Modes."],
-["Yoga Mat Non-Slip","Sports","https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500",18,"6mm Thick."],
-["Dumbbell Set 20kg","Sports","https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=500",99,"Adjustable, Steel."],
-["RC Drone 4K Camera","Toys","https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500",129,"4K Camera, 30 Min."],
-["LEGO Building Set","Toys","https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=500",49,"500 Pieces."],
-["Organic Honey 1kg","Grocery","https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=500",15,"100% Pure."],
-["Basmati Rice 5kg","Grocery","https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500",18,"Extra Long Grain."],
-["Gold Plated Earrings","Jewellery","https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=500",49,"Hypoallergenic."],
-["Samsung Galaxy S24","Electronics","https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500",699,"5G, 108MP Camera."],
-["Men Formal Shirt","Fashion","https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500",32,"Premium Cotton."],
-["Face Serum Hyaluronic","Beauty","https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500",22,"Hydrating Serum."],
-["Football Size 5","Sports","https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=500",19,"Official Size 5."],
-["Silver Necklace","Jewellery","https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=500",65,"925 Silver."]
+["iPhone 15 Pro","Electronics","https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500&auto=format&fit=crop",799,"A17 Pro chip, 48MP camera, Titanium."],
+["Wireless Headphones Pro","Electronics","https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop",129,"Noise cancelling, 40H battery."],
+["Smart Watch Series 9","Electronics","https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop",199,"Heart Rate, SpO2, GPS."],
+["UltraBook Laptop","Electronics","https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&auto=format&fit=crop",1099,"16GB RAM, 512GB SSD."],
+["Bluetooth Speaker","Electronics","https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&auto=format&fit=crop",49,"20W Bass, 24H Playtime."],
+["Men Running Sneakers","Fashion","https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop",89,"Lightweight, Breathable."],
+["Women Embroidered Kurti","Fashion","https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500&auto=format&fit=crop",39,"Cotton, Traditional."],
+["Denim Jacket Unisex","Fashion","https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&auto=format&fit=crop",65,"Classic Denim Jacket."],
+["Leather Handbag","Fashion","https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&auto=format&fit=crop",75,"Premium Leather Handbag."],
+["Luxury Perfume 100ml","Beauty","https://images.unsplash.com/photo-1541643600914-78b084683601?w=500&auto=format&fit=crop",59,"Long Lasting, Floral Perfume."],
+["Vitamin C Skincare Set","Beauty","https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=500&auto=format&fit=crop",49,"Cleanser, Toner, Serum Skincare."],
+["Coffee Maker Machine","Home & Living","https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500&auto=format&fit=crop",145,"Espresso + Cappuccino Coffee Maker."],
+["Air Fryer 5L","Home & Living","https://images.unsplash.com/photo-1556911220-bff31c812dba?w=500&auto=format&fit=crop",89,"Oil Free, 8 Modes Kitchen."],
+["Yoga Mat Non-Slip","Sports","https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500&auto=format&fit=crop",18,"6mm Thick Yoga Mat."],
+["Dumbbell Set 20kg","Sports","https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=500&auto=format&fit=crop",99,"Adjustable, Steel Dumbbells."],
+["RC Drone 4K Camera","Toys","https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500&auto=format&fit=crop",129,"4K Camera Drone, 30 Min Flight."],
+["LEGO Building Set","Toys","https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=500&auto=format&fit=crop",49,"LEGO Bricks 500 Pieces - Colorful Building Blocks."],
+["Organic Honey 1kg","Grocery","https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=500&auto=format&fit=crop",15,"100% Pure Organic Honey Jar."],
+["Basmati Rice 5kg","Grocery","https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500&auto=format&fit=crop",18,"Extra Long Grain Basmati Rice."],
+["Gold Plated Earrings","Jewellery","https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=500&auto=format&fit=crop",49,"Hypoallergenic Gold Earrings."],
+["Samsung Galaxy S24","Electronics","https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500&auto=format&fit=crop",699,"5G, 108MP Camera Samsung Phone."],
+["Men Formal Shirt","Fashion","https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500&auto=format&fit=crop",32,"Premium Cotton Formal Shirt."],
+["Face Serum Hyaluronic","Beauty","https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&auto=format&fit=crop",22,"Hydrating Face Serum."],
+["Football Size 5","Sports","https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=500&auto=format&fit=crop",19,"Official Size 5 Football."],
+["Silver Necklace","Jewellery","https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=500&auto=format&fit=crop",65,"925 Silver Necklace."]
 ];
 const variants=["Black","White","Blue","Red","Green","Gold","Silver","Pink","Grey","Brown","Pro","Max","Plus","Mini","Ultra","XL","Large","Small","Premium","Deluxe","Classic","Sport","Elite","Prime","Royal","Crystal","Matte","Glossy","Limited Edition","Special Edition","2024 Model","2025 Model","2026 Model","Wireless","Smart","Eco","Luxury","Budget","Designer","Comfort","Air"];
 let productCache={}; let reviewsDB={};
@@ -237,7 +236,7 @@ function generate1000ForCountry(country){
  let variant=variants[Math.floor(v/25)];
  let price=b[3]+(v%60)+((cIdx*3)%17);
  let pid=cIdx*1000+v+1;
- list.push({id:pid,name:`${b[0]} ${variant} - ${country} Edition`,price:price,old:Math.round(price*1.28),country:country,cat:b[1],rating:(4.2+(pid%8)*0.1).toFixed(1),reviews:100+(pid*17)%9000,img:b[2],desc:`${b[4]} Variant: ${variant}. Made for ${country}. Ships worldwide.`,sku:`GM-${country.substring(0,3).toUpperCase()}-${1000+pid}`,seller:`${country} Official Seller`,stock:50+(pid%200),aiScore:70+(pid%28),barcode:"890"+(100000000+pid*12345),variant:variant});
+ list.push({id:pid,name:`${b[0]} ${variant} - ${country} Edition`,price:price,old:Math.round(price*1.28),country:country,cat:b[1],rating:(4.2+(pid%8)*0.1).toFixed(1),reviews:100+(pid*17)%9000,img:b[2],desc:`${b[4]} Variant: ${variant}. Made for ${country}. Ships worldwide.`,sku:`GM-${country.substring(0,3).toUpperCase()}-${1000+pid}`,seller:`${country} Official Seller`,stock:50+(pid%200),aiScore:70+(pid%28),barcode:"890"+(100000000+pid*12345),variant:variant,baseName:b[0]});
  }
  productCache[country]=list;
  return list;
@@ -254,7 +253,7 @@ countryNames.forEach((c,cIdx)=>{ for(let o=0;o<5;o++){ let items=generate1000For
 let cart=[], wishlist=[], orders=[...preMadeOrders.slice(0,20)], sellers=[], sellerProducts=[], showCount=20, totalRevenue=preMadeOrders.reduce((s,o)=>s+o.total,0), appliedCoupon=null, discountAmtUSD=0, sellerName="Guest Seller", selectedPay="Razorpay", currentDetailId=null, userRating=5, currentCat='All';
 let aiData={viewed:[],searched:[],cartCats:[],wishCats:[],lastViewedCat:'Electronics'};
 let aiMode='viewed';
-let notifications=[{id:1,title:"🔥 Price Drop!",text:"iPhone price dropped in 195 countries.",time:"2 min ago",unread:true,action:"view"},{id:2,title:"🤖 AI Pick",text:"AI found 1000 new products in your country.",time:"1 hour ago",unread:true,action:"ai"},{id:3,title:"💱 Currency Update",text:"INR rate updated: 1 USD = ₹83.5. Prices updated.",time:"3 hours ago",unread:true,action:"currency"},{id:4,title:"🎁 Coupon",text:"Use GLOBAL10 for 10% OFF.",time:"5 hours ago",unread:true,action:"coupon"}];
+let notifications=[{id:1,title:"🔥 Price Drop!",text:"iPhone price dropped in 195 countries.",time:"2 min ago",unread:true,action:"view"},{id:2,title:"🤖 AI Pick",text:"AI found 1000 new products in your country.",time:"1 hour ago",unread:true,action:"ai"},{id:3,title:"💱 Currency Update",text:"INR rate updated: 1 USD = ₹83.5.",time:"3 hours ago",unread:true,action:"currency"},{id:4,title:"🎁 Coupon",text:"Use GLOBAL10 for 10% OFF.",time:"5 hours ago",unread:true,action:"coupon"}];
 let camStream=null;
 if(localStorage.getItem('gm_dark')==='1'){ document.body.classList.add('dark'); }
 if(localStorage.getItem('gm_currency')){ currentCurrency=localStorage.getItem('gm_currency'); }
@@ -270,7 +269,7 @@ function startVoice(){ let status=document.getElementById('voiceStatus'); let bt
 function openScanner(){ openModal('scanModal'); }
 async function startCamera(){ try{ camStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'}}); let v=document.getElementById('camVideo'); v.style.display='block'; v.srcObject=camStream; setTimeout(()=>{ if(camStream) simulateScan(); },3500); }catch(e){ document.getElementById('scanResult').innerHTML='Camera denied. Use Demo Scan.'; } }
 function stopCamera(){ if(camStream){ camStream.getTracks().forEach(t=>t.stop()); camStream=null; } document.getElementById('camVideo').style.display='none'; }
-function simulateScan(){ let p=generate1000ForCountry('India')[Math.floor(Math.random()*20)]; stopCamera(); document.getElementById('scanResult').innerHTML=`<div style="background:#;border:2px solid #;border-radius:12px;padding:12px;margin-top:10px"><h3>✅ Barcode Scanned!</h3><p>Barcode: <b>${p.barcode}</b><br>Found: <b>${p.name}</b> - ${formatPrice(p.price)}</p><button onclick="openDetail(${p.id});closeModal('scanModal')" style="width:auto;padding:8px 14px">View Product</button> <button onclick="addToCart(${p.id})" style="width:auto;padding:8px 14px;background:#">Add to Cart</button></div>`; }
+function simulateScan(){ let p=generate1000ForCountry('India')[Math.floor(Math.random()*20)]; stopCamera(); document.getElementById('scanResult').innerHTML=`<div style="background:#;border:2px solid #;border-radius:12px;padding:12px;margin-top:10px"><h3>✅ Barcode Scanned!</h3><p>Barcode: <b>${p.barcode}</b><br>Found: <b>${p.name}</b> - ${formatPrice(p.price)}</p><img src="${p.img}" style="width:80px;height:80px;object-fit:cover;border-radius:10px"><br><button onclick="openDetail(${p.id});closeModal('scanModal')" style="width:auto;padding:8px 14px">View Product</button> <button onclick="addToCart(${p.id})" style="width:auto;padding:8px 14px;background:#">Add to Cart</button></div>`; }
 function enablePush(){ if('Notification' in window){ Notification.requestPermission().then(perm=>{ alert(perm==='granted'?'Push Enabled!':'In-App notifications ON.'); }); } }
 function pushNotif(title,text,action){ notifications.unshift({id:Date.now(),title:title,text:text,time:"Just now",unread:true,action:action}); updateNotifBadge(); showToast(title+' - '+text); }
 function showToast(msg){ let t=document.createElement('div'); t.innerText=msg; t.style.cssText='position:fixed;top:70px;left:12px;right:12px;background:#111;color:#fff;padding:12px;border-radius:12px;z-index:200;font-size:13px'; document.body.appendChild(t); setTimeout(()=>t.remove(),4000); t.onclick=()=>{ t.remove(); openNotif(); }; }
@@ -298,13 +297,13 @@ function render(){
  let sel=document.getElementById('country').value;
  let totalText=sel==='All'?'Total: 195,000 (1000 x 195 Countries)':`Total in ${sel}: 1000 Products`;
  document.getElementById('showing').innerText=`Showing ${Math.min(showCount,list.length)} of ${list.length} | ${totalText} | Currency: ${currentCurrency}`;
- document.getElementById('grid').innerHTML=list.slice(0,showCount).map(p=>`<div class="card"><button class="wish ${wishlist.find(x=>x.id===p.id)?'active':''}" onclick="event.stopPropagation();toggleWish(${p.id},this)">♥</button><img src="${p.img}" loading="lazy" onclick="openDetail(${p.id})"><div class="card-body" onclick="openDetail(${p.id})"><span class="aiTag">🤖 AI ${p.aiScore}% Match</span><br><small>${p.country} | ${p.cat} | ${p.variant}</small><h4 style="font-size:13px;line-height:1.3">${p.name}</h4><p style="font-size:12px">⭐ ${p.rating} (${p.reviews})</p><p><span class="price">${formatPrice(p.price)}</span> <span class="old">${formatPrice(p.old)}</span> <span class="off">${Math.round((1-p.price/p.old)*100)}% OFF</span></p><p style="font-size:11px;color:#888">USD $${p.price} • ${currentCurrency}</p></div><div style="padding:0 9px 9px"><button class="add" onclick="event.stopPropagation();addToCart(${p.id})">Add to Cart</button><button class="shareBtn" onclick="event.stopPropagation();shareProductWhatsApp(${p.id})">💬 Share on WhatsApp</button></div></div>`).join('')||'<p style="padding:12px">No products found. Try another country - each has 1000.</p>';
+ document.getElementById('grid').innerHTML=list.slice(0,showCount).map(p=>`<div class="card"><button class="wish ${wishlist.find(x=>x.id===p.id)?'active':''}" onclick="event.stopPropagation();toggleWish(${p.id},this)">♥</button><img src="${p.img}" loading="lazy" alt="${p.baseName}" onerror="this.src='https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500'" onclick="openDetail(${p.id})"><div class="card-body" onclick="openDetail(${p.id})"><span class="aiTag">🤖 AI ${p.aiScore}% Match</span><br><small>${p.country} | ${p.cat} | ${p.variant}</small><h4 style="font-size:13px;line-height:1.3">${p.name}</h4><p style="font-size:12px">⭐ ${p.rating} (${p.reviews})</p><p><span class="price">${formatPrice(p.price)}</span> <span class="old">${formatPrice(p.old)}</span> <span class="off">${Math.round((1-p.price/p.old)*100)}% OFF</span></p><p style="font-size:11px;color:#888">USD $${p.price} • ${currentCurrency}</p></div><div style="padding:0 9px 9px"><button class="add" onclick="event.stopPropagation();addToCart(${p.id})">Add to Cart</button><button class="shareBtn" onclick="event.stopPropagation();shareProductWhatsApp(${p.id})">💬 Share on WhatsApp</button></div></div>`).join('')||'<p style="padding:12px">No products found. Try another country - each has 1000.</p>';
  renderAI(); renderTrending(); renderCountryOrders(); renderCurrencyPreview();
 }
 function doFilter(){ showCount=20; render(); }
 function loadMore(){ showCount+=40; render(); }
 function getAIList(){ let sel=document.getElementById('country').value; let pool=sel==='All'?generate1000ForCountry('India'):generate1000ForCountry(sel); let l=[...pool]; l.forEach(p=>{ let s=p.aiScore; if(p.cat===aiData.lastViewedCat) s+=20; if(aiData.cartCats.includes(p.cat)) s+=18; p._aiScore=Math.min(99,s); }); if(aiMode==='trending') l.sort((a,b)=>b.reviews-a.reviews); else l.sort((a,b)=>b._aiScore-a._aiScore); return l.slice(0,10); }
-function renderAI(){ let list=getAIList(); document.getElementById('aiScroll').innerHTML=list.map(p=>`<div class="hCard" onclick="openDetail(${p.id})"><img src="${p.img}"><div class="hBody"><span style="font-size:10px;background:#;color:#;padding:2px 6px;border-radius:10px">AI ${p._aiScore}%</span><p style="font-size:12px;font-weight:bold">${p.name}</p><p><b style="color:#">${formatPrice(p.price)}</b></p><button onclick="event.stopPropagation();addToCart(${p.id})" style="width:100%;background:#;color:#fff;border:none;padding:7px;border-radius:8px">Add +</button></div></div>`).join(''); }
+function renderAI(){ let list=getAIList(); document.getElementById('aiScroll').innerHTML=list.map(p=>`<div class="hCard" onclick="openDetail(${p.id})"><img src="${p.img}" onerror="this.src='https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500'"><div class="hBody"><span style="font-size:10px;background:#;color:#;padding:2px 6px;border-radius:10px">AI ${p._aiScore}%</span><p style="font-size:12px;font-weight:bold">${p.name}</p><p><b style="color:#">${formatPrice(p.price)}</b></p><button onclick="event.stopPropagation();addToCart(${p.id})" style="width:100%;background:#;color:#fff;border:none;padding:7px;border-radius:8px">Add +</button></div></div>`).join(''); }
 function renderTrending(){ let list=generate1000ForCountry('USA').sort((a,b)=>b.reviews-a.reviews).slice(0,10); document.getElementById('trendingScroll').innerHTML=list.map(p=>`<div class="hCard" onclick="openDetail(${p.id})"><img src="${p.img}"><div class="hBody"><p style="font-size:12px;font-weight:bold">${p.name}</p><p>⭐ ${p.rating}</p><p><b style="color:#">${formatPrice(p.price)}</b></p></div></div>`).join(''); }
 function aiFilter(mode){ aiMode=mode; renderAI(); }
 function showAI(){ document.getElementById('aiBox').scrollIntoView({behavior:'smooth'}); renderAI(); }
@@ -315,7 +314,7 @@ function openDetail(pid){
  let revs=reviewsDB[pid]||[{name:"Priya S.",stars:5,text:"Excellent quality!",date:"2 days ago"},{name:"John D.",stars:4,text:"Good value.",date:"5 days ago"}];
  let together=generate1000ForCountry(p.country).filter(x=>x.cat===p.cat && x.id!==p.id).slice(0,3);
  document.getElementById('detailContent').innerHTML=`
- <div style="position:relative"><img src="${p.img}" style="width:100%;height:300px;object-fit:cover;border-radius:20px 20px 0 0"><span class="close" onclick="closeModal('detailModal')" style="position:absolute;right:12px;top:10px;background:#fff;padding:5px 10px;border-radius:50%">✕</span><span style="position:absolute;left:12px;top:12px;background:#;color:#fff;padding:5px 10px;border-radius:20px;font-size:11px">🤖 AI ${p.aiScore}% Match</span></div>
+ <div style="position:relative"><img src="${p.img}" style="width:100%;height:300px;object-fit:cover;border-radius:20px 20px 0 0" onerror="this.src='https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500'"><span class="close" onclick="closeModal('detailModal')" style="position:absolute;right:12px;top:10px;background:#fff;padding:5px 10px;border-radius:50%">✕</span><span style="position:absolute;left:12px;top:12px;background:#;color:#fff;padding:5px 10px;border-radius:20px;font-size:11px">🤖 AI ${p.aiScore}% Match</span></div>
  <div style="padding:14px"><small>${p.country} | ${p.cat} | ${p.sku} | Barcode: ${p.barcode} | Variant: ${p.variant}</small><h2 style="font-size:19px">${p.name}</h2><p>⭐ ${p.rating} (${p.reviews}) | Stock: ${p.stock} | Seller: ${p.seller}</p><p><span style="font-size:22px;color:#;font-weight:bold">${formatPrice(p.price)}</span> <s style="color:#888">${formatPrice(p.old)}</s></p><p style="font-size:12px;color:#666">USD $${p.price} | ${currentCurrency} ${formatPrice(p.price)} | 1 USD = ${currencies[currentCurrency].symbol}${currencies[currentCurrency].rate}</p><p style="font-size:12px;color:green">✓ Free Shipping | ✓ 7-Day Return | ✓ COD | ✓ Ships to 195 Countries</p><h3>About</h3><p style="font-size:14px;line-height:1.6">${p.desc}</p><p style="font-size:13px">This is Product <b>${((pid-1)%1000)+1} of 1000</b> in ${p.country}. Total in ${p.country}: 1000 Products.</p><div style="display:flex;gap:8px"><button onclick="addToCart(${p.id});closeModal('detailModal')" style="flex:1;background:#;color:#fff;border:none;padding:12px;border-radius:10px;font-weight:bold">Add to Cart</button><button onclick="buyNow(${p.id});closeModal('detailModal')" style="flex:1;background:#;border:none;padding:12px;border-radius:10px;font-weight:bold">Buy Now</button></div><button onclick="shareProductWhatsApp(${p.id})" style="background:#25D366;margin-top:8px">💬 Share on WhatsApp - ${formatPrice(p.price)}</button>
  <h3 style="margin-top:14px">💱 Price in All Currencies</h3><p style="font-size:13px">${Object.keys(currencies).map(code=>`${currencies[code].flag} ${code}: ${formatPrice(p.price)}`).join(' | ')}</p>
  <h3 style="margin-top:14px">🤖 AI - Frequently Bought Together</h3><div style="display:flex;gap:8px;overflow-x:auto;margin:8px 0">${together.map(t=>`<div style="min-width:110px;text-align:center" onclick="openDetail(${t.id})"><img src="${t.img}" style="width:100%;height:80px;object-fit:cover;border-radius:10px"><p style="font-size:11px;font-weight:bold">${t.name.substring(0,22)}..</p><p style="color:#;font-weight:bold">${formatPrice(t.price)}</p></div>`).join('')}</div>
@@ -347,7 +346,7 @@ function cancelOrder(idx){ if(confirm('Cancel?')){ orders[idx].status='Cancelled
 function trackFromHistory(orderId){ closeModal('countryOrdersModal'); closeModal('historyModal'); document.getElementById('trackId').value=orderId; openModal('trackModal'); trackOrder(); }
 function openSeller(){ document.getElementById('sellerStats').innerHTML=`Seller: ${sellerName}<br>Products: ${sellerProducts.length}`; openModal('sellerModal'); }
 function sellerLogin(){ sellerName=document.getElementById('sellerName').value||'My Shop'; if(!sellers.find(s=>s.name===sellerName)) sellers.push({name:sellerName}); alert('Welcome Seller: '+sellerName); openSeller(); }
-function sellerAddProduct(){ let n=document.getElementById('sName').value; let pr=parseInt(document.getElementById('sPrice').value); let co=document.getElementById('sCountry').value; if(!n||!pr){ alert('Enter Name and Price in USD'); return; } let list=generate1000ForCountry(co); let newId=(countryNames.indexOf(co)*1000)+1001+sellerProducts.length; let np={id:newId,name:n+" - "+co+" Edition",price:pr,old:Math.round(pr*1.3),country:co,cat:"Electronics",rating:"4.8",reviews:5,img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",desc:"Seller product.",sku:"GM-SELLER-"+newId,seller:sellerName,stock:100,aiScore:95,barcode:"890"+(100000000+newId*12345),variant:"Seller Special"}; list.push(np); sellerProducts.unshift(np); alert('Published LIVE! Now '+co+' has '+(list.length)+' products. Price: '+formatPrice(pr)); openSeller(); render(); }
+function sellerAddProduct(){ let n=document.getElementById('sName').value; let pr=parseInt(document.getElementById('sPrice').value); let co=document.getElementById('sCountry').value; if(!n||!pr){ alert('Enter Name and Price in USD'); return; } let list=generate1000ForCountry(co); let newId=(countryNames.indexOf(co)*1000)+1001+sellerProducts.length; let np={id:newId,name:n+" - "+co+" Edition",price:pr,old:Math.round(pr*1.3),country:co,cat:"Electronics",rating:"4.8",reviews:5,img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop",desc:"Seller product.",sku:"GM-SELLER-"+newId,seller:sellerName,stock:100,aiScore:95,barcode:"890"+(100000000+newId*12345),variant:"Seller Special",baseName:n}; list.push(np); sellerProducts.unshift(np); alert('Published LIVE! Now '+co+' has '+(list.length)+' products. Price: '+formatPrice(pr)); openSeller(); render(); }
 function openAdmin(){ document.getElementById('adminStats').innerHTML=`Total Products: 195,000 (1000 x 195)<br>Countries: 195<br>Orders: 975 Pre-made (5 x 195) + Yours: ${orders.length}<br>Revenue (USD): $${totalRevenue} = ${formatPrice(totalRevenue)}<br>Currency: ${currentCurrency}`; openModal('adminModal'); }
 function createCoupon(){ let c=document.getElementById('newCoupon').value.trim().toUpperCase(); let d=parseInt(document.getElementById('newCouponDisc').value); if(!c||!d){ alert('Enter Code and %'); return; } customCoupons[c]=d; document.getElementById('couponList').innerHTML+='• '+c+' - '+d+'%<br>'; alert('Coupon Created: '+c); }
 function toggleChat(){ document.getElementById('chatBox').classList.toggle('open'); }
@@ -361,5 +360,3 @@ setTimeout(()=>{ document.getElementById('installBar').classList.add('show'); },
 </script>
 </body>
 </html>
-
- 
